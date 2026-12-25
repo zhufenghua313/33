@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>欢乐影视 · 应用下载</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    min-height:100vh;
+    background:linear-gradient(160deg,#0a1628 0%,#122544 55%,#0d1f3c 100%);
+    font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+    color:#e8eef7;
+    display:flex; flex-direction:column; align-items:center;
+    padding:40px 16px;
+  }
+  .brand { display:flex; align-items:center; gap:12px; margin-bottom:34px; }
+  .bar { width:5px; height:34px; background:linear-gradient(#f5c95b,#e0a62e); border-radius:3px; }
+  h1 { font-size:26px; letter-spacing:2px; }
+  .card {
+    width:100%; max-width:460px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(245,201,91,.25);
+    border-radius:14px;
+    padding:22px 24px;
+    margin-bottom:20px;
+    display:flex; align-items:center; gap:18px;
+    text-decoration:none; color:inherit;
+    transition:transform .15s, border-color .15s;
+  }
+  .card:hover { transform:translateY(-3px); border-color:#f5c95b; }
+  .icon {
+    flex:none; width:58px; height:58px; border-radius:13px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:30px; background:rgba(245,201,91,.14);
+  }
+  .name { font-size:19px; font-weight:600; color:#f5c95b; margin-bottom:6px; }
+  .desc { font-size:13px; color:#a9bdd8; line-height:1.5; }
+  .c-body { flex:1; min-width:0; }
+  .btns { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+  .dl {
+    display:inline-block; background:#f5c95b; color:#0a1628;
+    padding:8px 14px; width:196px; border-radius:22px; font-weight:700; font-size:14px;
+    text-decoration:none; transition:filter .15s;
+    text-align:center; line-height:1.4;
+  }
+  .dl-sub { display:block; font-size:12px; font-weight:400; }
+  .dl:hover { filter:brightness(1.1); }
+  .dl.alt { background:rgba(245,201,91,.14); color:#f5c95b; border:1px solid rgba(245,201,91,.45); }
+  .foot { margin-top:26px; text-align:center; }
+</style>
+</head>
+<body>
+  <div class="brand"><div class="bar"></div><h1>欢乐影视 · 应用下载</h1></div>
+  <div class="card">
+    <div class="icon">🎬</div>
+    <div class="c-body">
+      <div class="name">欢乐影仓 · 影视点播</div>
+      <div class="desc">已内置影视资源仓库，安装上之后可以直接使用（20261102 已更换新的仓库地址）。影视资源来自网上搜索所得，整理不易，请珍惜使用。</div>
+      <div class="btns">
+        <a class="dl" href="https://zh.efcc.cc/download/zhan/bbs.efcc.cc/apk/huanlecang_612.apk">下载欢乐影仓612版<span class="dl-sub">（适用于安卓9.0及以上系统）</span></a>
+        <a class="dl" href="https://zh.efcc.cc/download/zhan/bbs.efcc.cc/apk/huanlecang_356.apk">下载欢乐影仓356版<span class="dl-sub">（适用于安卓4.0系统）</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="icon">📺</div>
+    <div class="c-body">
+      <div class="name">欢乐直播 · 电视直播</div>
+      <div class="desc">已内置电视直播源（20261102 更新），安装上之后可以直接使用。资源来自网上搜索所得，整理不易，请珍惜使用。</div>
+      <div class="btns">
+        <a class="dl" href="https://zh.efcc.cc/download/zhan/bbs.efcc.cc/apk/huanlezhibo_212.apk">下载欢乐直播212版<span class="dl-sub">（适用于安卓电视或机顶盒）</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot"><a href="https://tl.efcc.cc/" style="color:#f5c95b;text-decoration:none;font-size:18px;font-weight:bold">← 返回欢乐工具站</a></div>
+</body>
+</html>
